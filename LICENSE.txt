@@ -1,0 +1,21 @@
+Naqy - pure voice
+Copyright (c) 2026 MA502. All rights reserved.
+
+Naqy (the application, its audio engine, its source code, its name and its look) is the property
+of MA502.
+
+You may install and use the Naqy program you received from MA502 for your own use, and pass the
+unmodified installer (Naqy-Setup.exe) or Naqy.exe on to others free of charge.
+
+Without written permission from MA502 you may not:
+  - sell Naqy or include it in a paid product or service;
+  - modify it, reverse engineer it, or publish changed versions;
+  - copy, publish or reuse its source code;
+  - remove or change this notice or the MA502 copyright.
+
+Naqy includes open-source components (among them DeepFilterNet 3, MIT OR Apache-2.0). They are not
+owned by MA502 and stay under their own licenses, which are reproduced in THIRD_PARTY_NOTICES.txt and
+under "Licenses" in the app. Nothing in this notice limits the rights those licenses give you.
+
+NAQY IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL MA502
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF NAQY.
