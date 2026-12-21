@@ -21,9 +21,12 @@ Naqy يعدّل على **المايك نفسه** مثل Equalizer APO، بدون
 
 - **عزل بالذكاء الاصطناعي** (DeepFilterNet 3) تتحكم بقوته، مع بوابة ذكية وإكولايزر وكمبريسور وليمتر.
 - **Basic و Advanced:** خيارات سريعة، أو تحكم كامل بكل شي.
+- **البروفايلات:** احفظ صوتك كامل باسم وبدّل بينها بضغطة، مع 13 ستايل صوت جاهز وإكولايزر من 10 نطاقات.
 - **Send audio:** تبث صوت أغنية أو فيديو في المايك بدون درايفرات. ما يتأثر بالعزل، وتقدر توديه يمين أو يسار.
 - **السماعات:** Bass و Mid و Treble على كل اللي تسمعه.
 - **استيراد وتصدير:** إعداداتك كلها في ملف، أو كود تلصقه لأخوياك في ديسكورد.
+- **خفيف وسريع:** تأخير 30 ms بس، وحوالي 3 إلى 6 MB من الذاكرة.
+- **النافذة يتغيّر حجمها،** و F11 لملء الشاشة.
 - **عربي وإنقليزي.**
 - **يتحدّث بنفسه:** كل نسخة جديدة توصلك تلقائياً.
 
@@ -52,9 +55,12 @@ Naqy processes your **real microphone itself**, the way Equalizer APO does: no v
 
 - **AI voice isolation** (DeepFilterNet 3) with adjustable strength, plus a smart gate, equalizer, compressor and limiter.
 - **Basic and Advanced:** quick choices, or every control.
+- **Profiles:** save your whole sound under a name and switch with one click, plus 13 voice presets on a 10-band equalizer.
 - **Send audio:** play a song or video into your mic without drivers. It skips the voice processing and can be panned left or right.
 - **Headphones:** Bass, Mid and Treble on everything you hear.
 - **Import / Export:** all your sound settings in one file, or one line to paste in a chat.
+- **Light and fast:** 30 ms latency, about 3–6 MB of memory.
+- **Resizable window,** with F11 for full screen.
 - **English and Arabic.**
 - **Updates itself:** new versions install automatically.
 
