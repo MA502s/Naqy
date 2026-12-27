@@ -24,8 +24,8 @@ Naqy يعدّل على **المايك نفسه** مثل Equalizer APO، بدون
 - **البروفايلات:** احفظ صوتك كامل باسم وبدّل بينها بضغطة، مع 13 ستايل صوت جاهز وإكولايزر من 10 نطاقات.
 - **صوت ناعم:** يهدّي الحدّة المزعجة، والصراخ والضحك يوصلون بدون ما ينقصّون.
 - **ميوت المايك:** زر واحد واختصار تختاره، يسكّت المايك كامل حتى داخل اللعبة.
-- **المقاطع والتسجيل:** إلى 8 مقاطع تشغّلها في مايكك، ولكل واحد اختصار، وزر تسجيل واحد لصوتك وكل اللي تسمعه.
-- **Send audio:** تبث صوت أغنية أو فيديو في المايك بدون درايفرات. ما يتأثر بالعزل، وتقدر توديه يمين أو يسار.
+- **المقاطع والتسجيل:** إلى 8 مقاطع تشغّلها في مايكك، ولكل واحد اختصار، وزر تسجيل واحد لصوتك وكل اللي تسمعه، بجودة كاملة (FLAC).
+- **Send audio:** تبث صوت أغنية أو فيديو في المايك بدون درايفرات. ما يتأثر بالعزل، وتقدر توديه يمين أو يسار وتسمعه أنت بعد من نفس الجهة.
 - **السماعات:** Bass و Mid و Treble على كل اللي تسمعه.
 - **استيراد وتصدير:** إعداداتك كلها في ملف، أو كود تلصقه لأخوياك في ديسكورد.
 - **خفيف وسريع:** تأخير 30 ms بس، وحوالي 3 إلى 6 MB من الذاكرة.
@@ -61,8 +61,8 @@ Naqy processes your **real microphone itself**, the way Equalizer APO does: no v
 - **Profiles:** save your whole sound under a name and switch with one click, plus 13 voice presets on a 10-band equalizer.
 - **Soft voice:** calms harsh highs, while shouts and laughs still get through.
 - **Mute mic:** one switch and a shortcut you choose, silencing the whole mic even in a game.
-- **Sounds & recording:** up to 8 sounds played into your mic, a shortcut each, and one Record button for your voice and everything you hear.
-- **Send audio:** play a song or video into your mic without drivers. It skips the voice processing and can be panned left or right.
+- **Sounds & recording:** up to 8 sounds played into your mic, a shortcut each, and one Record button for your voice and everything you hear, in full quality (FLAC).
+- **Send audio:** play a song or video into your mic without drivers. It skips the voice processing and can be panned left or right, in your own headphones too.
 - **Headphones:** Bass, Mid and Treble on everything you hear.
 - **Import / Export:** all your sound settings in one file, or one line to paste in a chat.
 - **Light and fast:** 30 ms latency, about 3–6 MB of memory.
