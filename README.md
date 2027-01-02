@@ -19,18 +19,18 @@ Windows 10 / 11 (64-bit) · by **MA502**
 
 Naqy يعدّل على **المايك نفسه** مثل Equalizer APO، بدون مايك وهمي وبدون درايفرات. أي برنامج ياخذ صوتك (ديسكورد، الألعاب، OBS، المتصفح) يوصله صوتك نقي على طول، حتى لو برنامج Naqy مقفول.
 
-- **عزل بالذكاء الاصطناعي** (DeepFilterNet 3) تتحكم بقوته، مع بوابة ذكية وإكولايزر وكمبريسور وليمتر.
-- **Basic و Advanced:** خيارات سريعة، أو تحكم كامل بكل شي.
-- **البروفايلات:** احفظ صوتك كامل باسم وبدّل بينها بضغطة، مع 13 ستايل صوت جاهز وإكولايزر من 10 نطاقات.
-- **صوت ناعم:** يهدّي الحدّة المزعجة، والصراخ والضحك يوصلون بدون ما ينقصّون.
-- **ميوت المايك:** زر واحد واختصار تختاره، يسكّت المايك كامل حتى داخل اللعبة.
+- **عزل بالذكاء الاصطناعي** (DeepFilterNet 3) تتحكم بقوته، ونقاوة تلقائية: المايك المكتوم ينفتح والحاد يهدى بدون ما تضبط شي.
+- **شكّل صوتك بيدك:** خمس نقاط تحركها وأنت تسولف، مع «تراجع» عن كل خطوة وستايلات جاهزة. واللي يبي أكثر عنده إكولايزر من 10 نطاقات وبوابة وكمبريسور وليمتر.
+- **الصدى:** لصوتك وللأغنية: غرفة، قاعة، ملعب، تكرار. وصدى الأغنية تضبطه بيدك، وما يجي على المكالمات.
+- **يمين ويسار:** حرّك صوتك أو الأغنية وأنت تسولف، بالتدريج وبدون قطع.
+- **أغنية بالمايك:** أغنية أو فيديو يسمعه غيرك من مايكك بدون درايفرات، وما يتأثر بالعزل.
+- **الميكسر:** علو كل برنامج لحاله، ولكل واحد كتم.
 - **المقاطع والتسجيل:** إلى 8 مقاطع تشغّلها في مايكك، ولكل واحد اختصار، وزر تسجيل واحد لصوتك وكل اللي تسمعه، بجودة كاملة (FLAC).
-- **Send audio:** تبث صوت أغنية أو فيديو في المايك بدون درايفرات. ما يتأثر بالعزل، وتقدر توديه يمين أو يسار وتسمعه أنت بعد من نفس الجهة.
-- **السماعات:** Bass و Mid و Treble على كل اللي تسمعه.
-- **استيراد وتصدير:** إعداداتك كلها في ملف، أو كود تلصقه لأخوياك في ديسكورد.
+- **الكتم:** زر واحد واختصار تختاره، يسكّت المايك كامل حتى داخل اللعبة. والصراخ والضحك يوصلون بدون ما ينقصّون.
+- **وزنياتي:** احفظ صوتك كامل باسم وبدّل بينها بضغطة، أو أرسلها لأخوياك ملف أو كود تلصقه في ديسكورد.
+- **السماعات:** باس ووسط وحدّة على كل اللي تسمعه.
 - **خفيف وسريع:** تأخير 30 ms بس، وحوالي 3 إلى 6 MB من الذاكرة.
-- **النافذة يتغيّر حجمها،** و F11 لملء الشاشة.
-- **عربي وإنقليزي.**
+- **عربي وإنجليزي،** وبالأسود أو الأبيض أو الكحلي.
 - **يتحدّث بنفسه:** كل نسخة جديدة توصلك تلقائياً.
 
 ## التثبيت
@@ -56,18 +56,18 @@ Naqy يعدّل على **المايك نفسه** مثل Equalizer APO، بدون
 
 Naqy processes your **real microphone itself**, the way Equalizer APO does: no virtual mic, no drivers. Every app that records your mic (Discord, games, OBS, browsers) gets your clean voice, even with the Naqy window closed.
 
-- **AI voice isolation** (DeepFilterNet 3) with adjustable strength, plus a smart gate, equalizer, compressor and limiter.
-- **Basic and Advanced:** quick choices, or every control.
-- **Profiles:** save your whole sound under a name and switch with one click, plus 13 voice presets on a 10-band equalizer.
-- **Soft voice:** calms harsh highs, while shouts and laughs still get through.
-- **Mute mic:** one switch and a shortcut you choose, silencing the whole mic even in a game.
-- **Sounds & recording:** up to 8 sounds played into your mic, a shortcut each, and one Record button for your voice and everything you hear, in full quality (FLAC).
-- **Send audio:** play a song or video into your mic without drivers. It skips the voice processing and can be panned left or right, in your own headphones too.
-- **Headphones:** Bass, Mid and Treble on everything you hear.
-- **Import / Export:** all your sound settings in one file, or one line to paste in a chat.
+- **AI noise removal** (DeepFilterNet 3) with adjustable strength, and a clean voice by itself: a muffled mic opens up and a sharp one calms down, with nothing to set.
+- **Shape your voice by hand:** five points you move while you talk, with Undo for every step and ready styles. For more there is a 10-band equalizer, a gate, a compressor and a limiter.
+- **Echo** for your voice and for the song: Room, Hall, Stadium, Repeat. The song's echo can be shaped by hand, and never goes on a call.
+- **Left and right:** move your voice or the song while you talk; it glides, nothing is cut.
+- **Music to mic:** others hear a song or a video through your mic, without drivers and untouched by the voice processing.
+- **App mixer:** how loud each app is, with a mute for each.
+- **Sounds and recording:** up to 8 sounds played into your mic, a shortcut each, and one Record button for your voice and everything you hear, in full quality (FLAC).
+- **Mute:** one button and a shortcut you choose, silencing the whole mic even in a game. Shouts and laughs still get through.
+- **My tunings:** save your whole sound under a name and switch with one click, or send it to a friend as a file or one line to paste in a chat.
+- **Headphones:** bass, mid and treble on everything you hear.
 - **Light and fast:** 30 ms latency, about 3–6 MB of memory.
-- **Resizable window,** with F11 for full screen.
-- **English and Arabic.**
+- **English and Arabic,** in black, white or navy.
 - **Updates itself:** new versions install automatically.
 
 ## Install
